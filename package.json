@@ -4,8 +4,8 @@
   "packageManager": "pnpm@9.4.0",
   "scripts": {
     "prebuild": "node scripts/no-ellipsis-check.mjs",
-    "build": "turbo run build",
-    "dev": "turbo run dev --parallel",
+    "build": "node init && turbo run build",
+    "dev": "node init && turbo run dev --parallel",
     "lint": "turbo run lint",
     "typecheck": "turbo run typecheck",
     "test": "turbo run test",
